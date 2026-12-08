@@ -1,0 +1,40 @@
+.category {
+  overflow: hidden;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 4px 18px #67414d0b;
+}
+
+.category img {
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+}
+
+.category h3 {
+  margin: 16px 20px 3px;
+  font-size: 18px;
+  color: var(--pink);
+}
+
+.category p {
+  margin: 0 20px 18px;
+  font-size: 13px;
+  color: #948994;
+}
+
+@media (max-width: 700px) {
+  .category img {
+    height: 120px;
+  }
+
+  .category h3 {
+    margin: 12px 14px 3px;
+    font-size: 16px;
+  }
+
+  .category p {
+    margin: 0 14px 14px;
+    font-size: 12px;
+  }
+}

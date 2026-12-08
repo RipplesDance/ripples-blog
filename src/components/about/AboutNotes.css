@@ -1,0 +1,31 @@
+.about-notes h2 {
+  margin: 0 0 10px;
+  color: #30324b;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.about-notes p {
+  margin: 0 0 14px;
+  font-size: 13px;
+  line-height: 1.95;
+}
+
+.about-notes section + section {
+  margin-top: 32px;
+  padding-top: 27px;
+  border-top: 1px solid #e8e3ee;
+}
+
+@media (max-width: 700px) {
+  .about-notes h2 {
+    font-size: 23px;
+  }
+
+  .about-notes {
+    border-top: 1px solid #e8e3ee;
+    padding-top: 28px;
+  }
+}

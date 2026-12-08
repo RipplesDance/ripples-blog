@@ -1,0 +1,103 @@
+.post-card {
+  display: flex;
+  min-height: 190px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 4px 18px #67414d0b;
+}
+
+.post-image {
+  width: 46%;
+  min-width: 0;
+  height: auto;
+  align-self: stretch;
+  object-fit: cover;
+  clip-path: polygon(0 0, 92% 0, 100% 100%, 0 100%);
+}
+
+.post-content {
+  flex: 1;
+  min-width: 0;
+  padding: 20px 22px 18px 14px;
+}
+
+.post-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #948994;
+  font-size: 12px;
+}
+
+.post-meta time {
+  flex-shrink: 0;
+}
+
+.post-content h3 {
+  margin: 8px 0;
+  color: var(--pink);
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 600;
+}
+
+.post-content p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.post-card.reverse {
+  flex-direction: row-reverse;
+}
+
+.reverse .post-image {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 8% 100%);
+}
+
+.reverse .post-content {
+  padding-left: 22px;
+  padding-right: 14px;
+}
+
+@media (max-width: 900px) {
+  .post-content {
+    padding: 15px;
+  }
+
+  .post-content h3 {
+    font-size: 16px;
+  }
+
+  .post-content p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 700px) {
+  .post-card,
+  .post-card.reverse {
+    display: block;
+  }
+
+  .post-image,
+  .reverse .post-image {
+    width: 100%;
+    height: 175px;
+    clip-path: none;
+  }
+
+  .post-content,
+  .reverse .post-content {
+    padding: 16px 18px 20px;
+  }
+
+  .post-content h3 {
+    font-size: 17px;
+  }
+
+  .post-content p {
+    font-size: 13px;
+  }
+}

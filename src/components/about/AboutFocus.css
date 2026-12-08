@@ -1,0 +1,51 @@
+.about-focus h2 {
+  margin: 0 0 10px;
+  color: #30324b;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.about-section-intro {
+  margin: 0 0 14px;
+  font-size: 13px;
+  line-height: 1.95;
+  color: #817b8f;
+}
+
+.about-focus-list {
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-focus-list li {
+  padding: 18px 0;
+  border-top: 1px solid #eee9f2;
+}
+
+.about-focus-list h3 {
+  margin: 0 0 7px;
+  color: #4a435f;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.about-focus-list p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.about-focus-list .about-tools {
+  margin-top: 9px;
+  color: #8a7ba6;
+  font-size: 11px;
+}
+
+@media (max-width: 700px) {
+  .about-focus h2 {
+    font-size: 23px;
+  }
+}
