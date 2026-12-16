@@ -8,7 +8,7 @@ import "./SiteHero.css";
 const ripplePath =
   "M-720 60Q-540 10-360 60T0 60T360 60T720 60T1080 60T1440 60T1800 60T2160 60L2160 140H-720Z";
 
-export default function SiteHero({ language, title, phase }) {
+export default function SiteHero({ language, title }) {
   const copy = homeCopy[language];
 
   return (
@@ -22,7 +22,7 @@ export default function SiteHero({ language, title, phase }) {
         />
       </picture>
       <div className="hero-title">
-        <div className={`hero-content page-transition--${phase}`}>
+        <div className="hero-content">
           <h1 id="site-title" lang="en">
             {title || homeHeroText.title}
           </h1>
