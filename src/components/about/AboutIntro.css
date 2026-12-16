@@ -23,7 +23,7 @@
   border-radius: 50%;
 }
 
-.about-intro h1 {
+.about-intro h2 {
   margin: 0 0 8px;
   color: #292b46;
   font-family: Georgia, 'Times New Roman', serif;
@@ -33,7 +33,7 @@
   letter-spacing: -0.8px;
 }
 
-.about-intro h1 span {
+.about-intro h2 span {
   color: #746498;
 }
 
@@ -70,7 +70,12 @@
 
 @media (max-width: 900px) {
   .about-intro {
+    grid-template-columns: 1fr;
     gap: 36px;
+  }
+
+  .about-illustration img {
+    aspect-ratio: 1.7;
   }
 }
 
@@ -81,7 +86,7 @@
     padding: 22px 0 34px;
   }
 
-  .about-intro h1 {
+  .about-intro h2 {
     font-size: 35px;
   }
 

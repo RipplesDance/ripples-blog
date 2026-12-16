@@ -6,6 +6,7 @@ export const aboutImages = {
 export const aboutCopy = {
   en: {
     pageTitle: 'About | Ripples',
+    mainLabel: 'About Ripples',
     pageDescription: 'Meet Ripples: a developer learning through practical projects, thoughtful interfaces and clear writing.',
     mockNotice: 'Sample profile · Frontend preview',
     eyebrow: 'A LITTLE INTRODUCTION',
@@ -31,6 +32,7 @@ export const aboutCopy = {
   },
   'zh-CN': {
     pageTitle: '关于 | Ripples',
+    mainLabel: '关于 Ripples',
     pageDescription: '认识 Ripples：通过实际项目、细致的界面和清晰的写作持续学习的开发者。',
     mockNotice: '示例简介 · 前端界面展示',
     eyebrow: '简单介绍一下',

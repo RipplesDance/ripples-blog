@@ -4,13 +4,17 @@ export const homeImages = {
   heroSmall: 'home/hero-lavender-night-small.jpg',
 };
 
+export const homeHeroText = {
+  title: 'blog by ripples',
+  words: ['learning', 'building', 'connecting'],
+};
+
 export const homeCopy = {
   en: {
     pageTitle: 'Ripples | Developer Notes',
     pageDescription: 'Notes on frontend development, APIs and databases. Learning, building and sharing with Ripples.',
-    heroTitle: 'blog by ripples',
-    heroSubtitle: 'Learning, building and connecting the full stack.',
     heroAlt: 'A moonlit lavender field beneath a deep blue sky',
+    heroSocials: 'Social platforms',
     mainLabel: 'Homepage content',
     mockNotice: 'Sample content · Frontend preview',
     featured: 'Featured notes',
@@ -20,9 +24,8 @@ export const homeCopy = {
   'zh-CN': {
     pageTitle: 'Ripples | 开发者笔记',
     pageDescription: '记录前端开发、后端接口与数据库的学习实践，与 Ripples 一起学习、构建和分享。',
-    heroTitle: 'Ripples 的开发笔记',
-    heroSubtitle: '从前端界面到后端接口，再到数据库，持续学习与构建。',
     heroAlt: '深蓝夜空下的月光薰衣草花田',
+    heroSocials: '社交平台',
     mainLabel: '主页内容',
     mockNotice: '模拟内容 · 前端界面展示',
     featured: '精选笔记',

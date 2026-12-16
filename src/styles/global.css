@@ -12,6 +12,7 @@
 
 body {
   margin: 0;
+  font-family: ui-rounded, "Trebuchet MS", system-ui, sans-serif;
   line-height: 1.7;
 }
 

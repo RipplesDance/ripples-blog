@@ -1,19 +1,4 @@
-.home-layout {
-  width: 100%;
-  display: grid;
-  grid-template-columns: 280px minmax(0, 1fr);
-  gap: 32px;
-  max-width: 1360px;
-  margin: auto;
-  padding: 24px 32px;
-  align-items: start;
-}
-
-.home-main {
-  min-width: 0;
-}
-
-.home-main > section + section {
+.home-page .home-main > section + section {
   margin-top: 36px;
 }
 
@@ -54,20 +39,7 @@
   gap: 22px;
 }
 
-@media (max-width: 900px) {
-  .home-layout {
-    grid-template-columns: 240px minmax(0, 1fr);
-    gap: 24px;
-    padding-inline: 24px;
-  }
-}
-
 @media (max-width: 700px) {
-  .home-layout {
-    display: block;
-    padding: 8px 16px 24px;
-  }
-
   .section-title {
     margin: 20px 0;
     font-size: 20px;

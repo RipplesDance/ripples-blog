@@ -1,9 +1,9 @@
 .hero {
   flex-shrink: 0;
   position: relative;
-  height: 60vh;
-  min-height: 390px;
-  max-height: 560px;
+  height: 65vh;
+  min-height: 460px;
+  max-height: 640px;
   overflow: hidden;
 }
 
@@ -28,34 +28,32 @@
 .hero-title {
   position: absolute;
   z-index: 1;
-  top: 42%;
+  top: 50%;
   left: 50%;
-  width: calc(100% - 32px);
+  width: calc(100% - 48px);
+  max-width: 1120px;
   transform: translate(-50%, -50%);
   text-align: center;
   color: white;
   text-shadow: 0 2px 6px #30243d25;
 }
 
-.hero-title > p {
-  margin: 0;
-  font-size: clamp(36px, 4vw, 52px);
-  letter-spacing: 3px;
-}
-
 .hero-title h1 {
-  margin: 0 0 12px;
-  font-size: clamp(32px, 3.8vw, 48px);
-  font-weight: 600;
-  letter-spacing: 0.02em;
+  margin: 0;
+  font-family: ui-rounded, "Trebuchet MS", system-ui, sans-serif;
+  font-size: clamp(48px, 7vw, 96px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.025em;
+  word-break: keep-all;
 }
 
-.hero-title > span {
-  display: block;
-  max-width: 46ch;
-  margin-inline: auto;
-  font-size: 14px;
-  letter-spacing: 0.5px;
+.hero-subtitle {
+  max-width: 52ch;
+  margin: 22px auto 0;
+  font-size: clamp(18px, 2.4vw, 30px);
+  font-weight: 400;
+  line-height: 1.55;
 }
 
 .hero-waves {
@@ -116,21 +114,45 @@
 
 @media (max-width: 700px) {
   .hero {
-    height: 55svh;
-    min-height: 380px;
+    height: 62svh;
+    min-height: 420px;
+    max-height: 600px;
   }
 
   .hero picture img {
     object-position: 45% center;
   }
 
-  .hero-title > span {
-    max-width: 34ch;
-    font-size: 13px;
-    letter-spacing: 0.3px;
+  .hero-title {
+    width: calc(100% - 32px);
+  }
+
+  .hero-title h1 {
+    font-size: clamp(32px, 9vw, 48px);
+  }
+
+  .hero-subtitle {
+    max-width: 30ch;
+    margin-top: 18px;
+    font-size: 16px;
   }
 
   .hero-waves {
     height: 65px;
   }
+}
+
+/* hero socials */
+
+.hero-socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 55px;
+  margin: 24px auto;
+}
+
+.hero-social--github img,
+.hero-social--x img {
+  filter: brightness(0) invert(1);
 }

@@ -9,7 +9,7 @@ export default function AboutPage({ language }) {
   const copy = aboutCopy[language];
 
   return (
-    <main className="about-main">
+    <div className="about-main">
       <p className="demo-note">{copy.mockNotice}</p>
       <AboutIntro copy={copy} language={language} image={aboutImages.landscape} />
       <div className="about-details">
@@ -20,6 +20,6 @@ export default function AboutPage({ language }) {
         <h2 id="about-site-title">{copy.siteNoteTitle}</h2>
         <p>{copy.siteNote}</p>
       </section>
-    </main>
+    </div>
   );
 }

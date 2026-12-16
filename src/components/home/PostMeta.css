@@ -1,0 +1,21 @@
+.post-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px 14px;
+  color: #817c94;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.post-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+}
+
+.post-meta-item img {
+  width: 14px;
+  height: 14px;
+  opacity: 0.55;
+}

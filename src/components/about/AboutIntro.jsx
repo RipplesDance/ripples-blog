@@ -1,6 +1,6 @@
 import React from "react";
 import { mockProfile, profileCopy } from "../../mocks/profile.js";
-import './AboutIntro.css';
+import "./AboutIntro.css";
 
 export default function AboutIntro({ copy, language, image }) {
   return (
@@ -10,25 +10,18 @@ export default function AboutIntro({ copy, language, image }) {
           <img
             src={`/images/${mockProfile.avatar}`}
             alt={profileCopy[language].avatarAlt}
-            width="56"
-            height="56"
           />
           <span>{copy.eyebrow}</span>
         </div>
-        <h1 id="about-title">
+        <h2 id="about-title">
           {copy.greeting} <span>{mockProfile.name}.</span>
-        </h1>
+        </h2>
         <p className="about-role">{copy.role}</p>
         <p className="about-introduction">{copy.introduction}</p>
         <p>{copy.story}</p>
       </div>
       <figure className="about-illustration">
-        <img
-          src={`/images/${image}`}
-          alt={copy.illustrationAlt}
-          width="800"
-          height="450"
-        />
+        <img src={`/images/${image}`} alt={copy.illustrationAlt} />
       </figure>
     </section>
   );

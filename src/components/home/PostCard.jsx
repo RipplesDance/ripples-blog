@@ -1,19 +1,19 @@
-import React from 'react';
-import './PostCard.css';
+import React from "react";
+import PostMeta from "./PostMeta.jsx";
+import "./PostCard.css";
 
 export default function PostCard({ article, reverse, language }) {
-  const date = new Intl.DateTimeFormat(language === 'en' ? 'en-GB' : 'zh-CN', {
-    day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC',
-  }).format(new Date(`${article.date}T00:00:00Z`));
-
   return (
-    <article className={`post-card${reverse ? ' reverse' : ''}`}>
-      <img className="post-image" src={`/images/${article.image}`} alt="" loading="lazy" width="600" height="300" />
+    <article className={`post-card ${reverse ? "reverse" : ""}`}>
+      <div className="post-image-frame">
+        <img
+          className="post-image"
+          src={`/images/${article.image}`}
+          loading="lazy"
+        />
+      </div>
       <div className="post-content">
-        <div className="post-meta">
-          <span>{article.category[language]}</span>
-          <time dateTime={article.date}>{date}</time>
-        </div>
+        <PostMeta article={article} language={language} />
         <h3>{article.title[language]}</h3>
         <p>{article.description[language]}</p>
       </div>
