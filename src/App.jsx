@@ -38,7 +38,7 @@ export default function App() {
       <SiteHero language={language} />
       <div className="home-layout">
         <Profile language={language} />
-        <main className="home-main">
+        <main>
           <Routes>
             <Route path="/" element={<HomePage language={language} />} />
             <Route path="/about" element={<AboutPage language={language} />} />
