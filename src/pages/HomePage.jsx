@@ -1,6 +1,6 @@
 import React from "react";
 import PostCard from "../components/home/PostCard.jsx";
-import { homeCopy, mockArticles, mockCategories } from "../mocks/home.js";
+import { homeCopy, mockArticles } from "../mocks/home.js";
 import "./HomePage.css";
 
 export default function HomePage({ language }) {

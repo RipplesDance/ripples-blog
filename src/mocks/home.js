@@ -16,10 +16,8 @@ export const homeCopy = {
     heroAlt: 'A moonlit lavender field beneath a deep blue sky',
     heroSocials: 'Social platforms',
     mainLabel: 'Homepage content',
-    mockNotice: 'Sample content · Frontend preview',
     featured: 'Featured notes',
     latest: 'Recent writing',
-    categories: 'Explore topics',
   },
   'zh-CN': {
     pageTitle: 'Ripples | 开发者笔记',
@@ -27,10 +25,8 @@ export const homeCopy = {
     heroAlt: '深蓝夜空下的月光薰衣草花田',
     heroSocials: '社交平台',
     mainLabel: '主页内容',
-    mockNotice: '模拟内容 · 前端界面展示',
     featured: '精选笔记',
     latest: '最新记录',
-    categories: '内容分类',
   },
 };
 
@@ -88,20 +84,5 @@ export const mockArticles = [
     category: { en: 'Quality', 'zh-CN': '质量与测试' },
     title: { en: 'A testing checklist for everyday UI changes', 'zh-CN': '给日常界面改动一份测试清单' },
     description: { en: 'Checking responsive layouts, keyboard access and translated content as part of a small, repeatable review routine.', 'zh-CN': '将响应式布局、键盘操作和翻译内容纳入日常检查，建立一套简单、可重复的验证习惯。' },
-  },
-];
-
-export const mockCategories = [
-  {
-    id: 'full-stack',
-    image: 'home/topic-full-stack.jpg',
-    title: { en: 'Full-stack notes', 'zh-CN': '全栈开发笔记' },
-    description: { en: 'Interfaces, APIs and data, connected.', 'zh-CN': '连接界面、接口与数据。' },
-  },
-  {
-    id: 'learning',
-    image: 'home/topic-learning.jpg',
-    title: { en: 'Learning in public', 'zh-CN': '公开学习记录' },
-    description: { en: 'Small experiments and lessons worth keeping.', 'zh-CN': '小小的实践，值得留下的收获。' },
   },
 ];
