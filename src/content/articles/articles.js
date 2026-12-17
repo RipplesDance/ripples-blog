@@ -72,3 +72,9 @@ const getArticlesByLanguage = function (language) {
 };
 console.log(getArticlesByLanguage("zh-CN"));
 export { getArticlesByLanguage };
+
+export function getArticleBySlug(slug, language) {
+  return getArticlesByLanguage(language).find(
+    (article) => article.slug === slug,
+  );
+}

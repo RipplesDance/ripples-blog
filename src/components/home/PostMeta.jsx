@@ -9,14 +9,13 @@ export default function PostMeta({ article, language }) {
     timeZone: "UTC",
   }).format(new Date(`${article.meta.date}T00:00:00Z`));
 
+  const category = `${article.meta.category.map((category) => category).join(", ")}`;
+
   return (
     <div className="post-meta">
       <span className="post-meta-item">
-        <img
-          src="/images/icons/lucide/folder.svg"
-          alt={article.meta.category[0]}
-        />
-        <span>{article.meta.category[0]}</span>
+        <img src="/images/icons/lucide/folder.svg" alt={category} />
+        <span>{category}</span>
       </span>
       <span className="post-meta-item">
         <img
