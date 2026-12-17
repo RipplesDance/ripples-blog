@@ -2,10 +2,13 @@ import React from "react";
 import PostCard from "../components/home/PostCard.jsx";
 import { homeCopy, mockArticles } from "../mocks/home.js";
 import "./HomePage.css";
+import articleFolders, {
+  getArticlesByLanguage,
+} from "../content/articles/articles.js";
 
 export default function HomePage({ language }) {
   const copy = homeCopy[language];
-
+  const articles = getArticlesByLanguage(language);
   return (
     <>
       <section aria-labelledby="pinned-title">
@@ -13,16 +16,18 @@ export default function HomePage({ language }) {
           {copy.featured}
         </h2>
         <div className="post-list">
-          {mockArticles
-            .filter((article) => article.featured)
-            .map((article, index) => (
-              <PostCard
-                key={article.id}
-                article={article}
-                reverse={index % 2 === 1}
-                language={language}
-              />
-            ))}
+          {articles
+            .filter((article) => article.meta.featured)
+            .map((article, index) => {
+              return (
+                <PostCard
+                  key={article.meta.id}
+                  article={article} // json object
+                  reverse={index % 2 === 1}
+                  language={language}
+                ></PostCard>
+              );
+            })}
         </div>
       </section>
       <section aria-labelledby="posts-title">
@@ -30,16 +35,14 @@ export default function HomePage({ language }) {
           {copy.latest}
         </h2>
         <div className="post-list">
-          {mockArticles
-            .filter((article) => !article.featured)
-            .map((article, index) => (
-              <PostCard
-                key={article.id}
-                article={article}
-                reverse={index % 2 === 1}
-                language={language}
-              />
-            ))}
+          {articles.map((article, index) => (
+            <PostCard
+              key={article.meta.id}
+              article={article}
+              reverse={index % 2 === 1}
+              language={language}
+            />
+          ))}
         </div>
       </section>
     </>

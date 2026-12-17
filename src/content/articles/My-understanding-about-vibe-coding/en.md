@@ -1,16 +1,6 @@
 ---
-id: my-understanding-about-vibe-coding
-author: Ripples
 title: "My understanding about vibe coding"
 description: "There are many harnesses nowadays. Do you know what the pros and cons are?"
-date: 2026-12-10
-creationMode: human
-featured: true
-category:
-  - AI
-  - vibe coding
-original: true
-status: draft
 ---
 
 ## What is vibe coding

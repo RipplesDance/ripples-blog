@@ -7,20 +7,23 @@ export default function PostMeta({ article, language }) {
     month: "short",
     year: "numeric",
     timeZone: "UTC",
-  }).format(new Date(`${article.date}T00:00:00Z`));
+  }).format(new Date(`${article.meta.date}T00:00:00Z`));
 
   return (
     <div className="post-meta">
       <span className="post-meta-item">
         <img
           src="/images/icons/lucide/folder.svg"
-          alt={article.category[language]}
+          alt={article.meta.category[0]}
         />
-        <span>{article.category[language]}</span>
+        <span>{article.meta.category[0]}</span>
       </span>
       <span className="post-meta-item">
-        <img src="/images/icons/lucide/calendar-days.svg" alt={article.date} />
-        <time dateTime={article.date}>{date}</time>
+        <img
+          src="/images/icons/lucide/calendar-days.svg"
+          alt={article.meta.date}
+        />
+        <time dateTime={article.meta.date}>{date}</time>
       </span>
     </div>
   );

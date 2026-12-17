@@ -8,14 +8,14 @@ export default function PostCard({ article, reverse, language }) {
       <div className="post-image-frame">
         <img
           className="post-image"
-          src={`/images/${article.image}`}
+          src={`/images/${article.meta.image}`}
           loading="lazy"
         />
       </div>
       <div className="post-content">
         <PostMeta article={article} language={language} />
-        <h3>{article.title[language]}</h3>
-        <p>{article.description[language]}</p>
+        <h3>{article.frontmatter.title}</h3>
+        <p>{article.frontmatter.description}</p>
       </div>
     </article>
   );
