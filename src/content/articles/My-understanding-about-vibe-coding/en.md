@@ -1,6 +1,7 @@
 ---
 title: "My understanding about vibe coding"
 description: "There are many harnesses nowadays. Do you know what the pros and cons are?"
+creationMode: human
 ---
 
 ## What is vibe coding

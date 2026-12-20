@@ -61,6 +61,9 @@ const getArticlesByLanguage = function (language) {
       continue;
     }
     const { frontmatter, content } = parseFrontmatter(raw);
+    if (frontmatter.draft) {
+      continue;
+    }
     articles.push({
       slug: key,
       meta: value,
