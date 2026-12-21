@@ -1,17 +1,8 @@
 ---
-id: my-understanding-about-AI-taste
-author: Ripples
-image: home/post-ui-hillside.jpg
 title: 关于AI味的理解
 description: 开发了6个月小说网站的AI味的总结与理解，聊聊AI的局限性
-category:
-  - AI
-  - writing
-  - novel
-date: 2026-08-12
-creationMode: human
-original: ture
 featured: true
+creationMode: human
 ---
 
 > 仅为个人观点，不喜勿喷，纯手打，希望对AI写小说的大家有小小的帮助。如有误导，私密马赛。
