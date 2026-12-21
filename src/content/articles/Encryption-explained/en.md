@@ -1,6 +1,9 @@
 ---
 title: "Encryption explained: from Caesar to end-to-end"
 description: "How can two people share a secret over a network that everyone can listen to? The answer is one of the cleverest ideas in computing."
+category:
+  - Security
+  - Fundamentals
 creationMode: AI generated
 ---
 

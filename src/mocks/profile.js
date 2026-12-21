@@ -6,7 +6,7 @@ export const profileCopy = {
     profileIntro:
       "Notes on web development, useful tools, reading and everyday life.",
     profileSocials: "Social platforms",
-    profileCategories: "Categories",
+    profileCategories: "Top categories",
   },
   "zh-CN": {
     profileLabel: "关于 Ripples",

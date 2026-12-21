@@ -9,7 +9,7 @@ export default function PostMeta({ article, language }) {
     timeZone: "UTC",
   }).format(new Date(`${article.meta.date}T00:00:00Z`));
 
-  const category = `${article.meta.category.map((category) => category).join(", ")}`;
+  const category = `${article.frontmatter.category.map((category) => category).join(", ")}`;
   // need i18n
   return (
     <div className="post-meta">

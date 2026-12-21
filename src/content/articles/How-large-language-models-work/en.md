@@ -1,6 +1,9 @@
 ---
 title: "How large language models work, in plain English"
 description: "Chatbots like ChatGPT and Claude are built on large language models. What are they, and why do they sometimes make things up?"
+category:
+  - AI
+  - Fundamentals
 creationMode: AI generated
 ---
 

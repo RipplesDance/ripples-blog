@@ -1,6 +1,9 @@
 ---
 title: "What the padlock in your browser really means"
 description: "HTTPS protects the road between you and a website, but it says nothing about whether the website is honest."
+category:
+  - Security
+  - Web
 creationMode: AI generated
 ---
 
