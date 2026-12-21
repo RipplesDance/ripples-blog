@@ -78,6 +78,6 @@ export { getArticlesByLanguage };
 
 export function getArticleBySlug(slug, language) {
   return getArticlesByLanguage(language).find(
-    (article) => article.slug === slug,
+    (article) => article.slug === slug, // slug is  the folder name
   );
 }

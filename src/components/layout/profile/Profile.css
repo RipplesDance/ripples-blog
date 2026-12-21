@@ -28,7 +28,7 @@
 }
 
 .profile .profile-name {
-  margin: 2px 0;
+  margin: 4px 0;
   color: #24233b;
   font-family: Georgia;
   font-size: 24px;
@@ -55,7 +55,7 @@
   justify-content: center;
   align-items: center;
   gap: 27px;
-  margin-top: 18px;
+  margin: 18px 0;
   color: #78758b;
 }
 

@@ -41,9 +41,6 @@ export default function ArticlePage({ language }) {
       <header className="article-header">
         <PostMeta article={article} language={language} />
         <h1 className="article-title">{frontmatter.title}</h1>
-        {frontmatter.description && (
-          <p className="article-description">{frontmatter.description}</p>
-        )}
         {(meta.author || frontmatter.creationMode) && (
           <div className="article-byline">
             {meta.author && <span>by {meta.author}</span>}
@@ -64,11 +61,7 @@ export default function ArticlePage({ language }) {
       </header>
 
       <div className="article-body">
-        {
-          <ReactMarkdown remarkPlugins={REMARK_PLUGINS}>
-            {content}
-          </ReactMarkdown>
-        }
+        <ReactMarkdown remarkPlugins={REMARK_PLUGINS}>{content}</ReactMarkdown>
       </div>
     </article>
   );
