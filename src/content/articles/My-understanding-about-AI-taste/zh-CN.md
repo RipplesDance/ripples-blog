@@ -1,7 +1,9 @@
 ---
 title: 关于AI味的理解
 description: 开发了6个月小说网站的AI味的总结与理解，聊聊AI的局限性
-featured: true
+category:
+  - AI
+  - 小说
 creationMode: human
 ---
 

@@ -1,6 +1,9 @@
 ---
 title: "How websites should store your password"
 description: "A good website never knows your password. Here is how hashing, salting and slow algorithms make that possible."
+category:
+  - Security
+  - Fundamentals
 creationMode: AI generated
 ---
 

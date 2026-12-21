@@ -1,6 +1,9 @@
 ---
 title: "What is an API? The waiter of the software world"
 description: "APIs let programs talk to each other. Here is what they are, how they look, and why you use them every day."
+category:
+  - Programming
+  - Fundamentals
 creationMode: AI generated
 ---
 

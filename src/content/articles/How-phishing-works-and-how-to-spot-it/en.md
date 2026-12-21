@@ -1,6 +1,9 @@
 ---
 title: "How phishing works and how to spot it"
 description: "Most attacks don't break into your computer. They persuade you to open the door. Learn the tricks and the defences."
+category:
+  - Security
+  - Awareness
 creationMode: AI generated
 ---
 

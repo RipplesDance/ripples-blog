@@ -1,19 +1,20 @@
 import React from "react";
 import { profileCopy, mockProfile } from "../../../mocks/profile.js";
+import {
+  getTopCategories,
+  getArticleStatus,
+} from "../../../content/articles/articles.js";
 import "./Profile.css";
+import { Link } from "react-router";
 
 export default function Profile({ language }) {
   const copy = profileCopy[language];
-
+  const categories = getTopCategories(language, 5);
+  const articleStatus = getArticleStatus(language);
   return (
     <aside className="profile" aria-label={copy.profileLabel}>
       <div className="profile-avatar">
-        <img
-          src={`/images/${mockProfile.avatar}`}
-          alt={copy.avatarAlt}
-          width="112"
-          height="112"
-        />
+        <img src={`/images/${mockProfile.avatar}`} alt={copy.avatarAlt} />
       </div>
       <h2 className="profile-name">{mockProfile.name}</h2>
       <p className="profile-role">{copy.profileRole}</p>
@@ -33,31 +34,37 @@ export default function Profile({ language }) {
           </a>
         ))}
       </div>
+      <section className="profile-status">
+        <Link to={undefined}>
+          <span>articles</span>
+          <span>{articleStatus.articleNum}</span>
+        </Link>
+        <Link to={undefined}>
+          <span>categories</span>
+          <span>{articleStatus.categoryNum}</span>
+        </Link>
+        <Link to={undefined}>
+          <span>chars</span>
+          <span>{Math.round(articleStatus.charNum / 1000, 2) + "k"}</span>
+        </Link>
+      </section>
 
-      <section
-        className="profile-section"
-        aria-labelledby="profile-categories-title"
-      >
-        <div id="profile-categories-title">
-          <img
-            src="/images/icons/lucide/folder.svg"
-            alt="folder"
-            aria-hidden="true"
-          />
-          <h3>{copy.profileCategories}</h3>
-        </div>
+      <section className="profile-section">
+        <h3>{copy.profileCategories}</h3>
+
         <ul className="profile-category-list">
-          {mockProfile.categories.map((category) => (
-            <li key={category.id}>
+          {categories.map((category) => (
+            <li key={category[0]}>
               <img
                 src="/images/icons/lucide/folder.svg"
-                alt=""
+                alt="folder"
                 aria-hidden="true"
               />
-              <span>{category.label[language]}</span>
-              <span className="profile-category-count">{category.count}</span>
+              <span>{category[0]}</span>
+              <span className="profile-category-count">{category[1]}</span>
             </li>
           ))}
+          <li className="other-categories">{`Other ${articleStatus.categoryNum - 5} categories yet to display`}</li>
         </ul>
       </section>
     </aside>

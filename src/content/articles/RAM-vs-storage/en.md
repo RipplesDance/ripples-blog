@@ -1,6 +1,9 @@
 ---
 title: "RAM vs storage: why your computer needs both"
 description: "They are both measured in gigabytes, but they do very different jobs. Here is the difference, in plain language."
+category:
+  - Hardware
+  - Fundamentals
 creationMode: AI generated
 ---
 
