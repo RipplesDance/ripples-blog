@@ -1,10 +1,3 @@
-.demo-note {
-  margin: 0 0 10px;
-  color: #948994;
-  font-size: 12px;
-  text-align: right;
-}
-
 .about-main {
   padding-bottom: 12px;
   color: #58566b;
@@ -21,7 +14,7 @@
 .about-site-note h2 {
   margin: 0 0 10px;
   color: #30324b;
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: Georgia, "Times New Roman", serif;
   font-size: 24px;
   font-weight: 500;
   line-height: 1.4;

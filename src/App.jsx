@@ -5,74 +5,45 @@ import SiteHeader from "./components/layout/header/SiteHeader.jsx";
 import SiteFooter from "./components/layout/footer/SiteFooter.jsx";
 import SiteHero from "./components/layout/hero/SiteHero.jsx";
 import Profile from "./components/layout/profile/Profile.jsx";
-import NotFound from "./components/common/NotFound.jsx";
-import usePageNavigation from "./hooks/usePageNavigation.js";
+import NotFound from "./pages/NotFound.jsx";
 import { homeCopy } from "./mocks/home.js";
 import { aboutCopy } from "./mocks/about.js";
 import { notFoundCopy } from "./mocks/notFound.js";
 import "./App.css";
-import "./styles/page-transitions.css";
+import { useLocation, Routes, Route } from "react-router";
 
 export default function App() {
-  const {
-    page: pathname,
-    phase,
-    navigate,
-    finishTransition,
-  } = usePageNavigation();
-  const [language, setLanguage] = useState("en");
-  const page =
-    pathname === "/" ? "home" : pathname === "/about" ? "about" : "not-found";
-  const copy = page === "about" ? aboutCopy[language] : homeCopy[language];
+  // language settings
+  const localLanguage = localStorage.getItem("language") ?? "en";
+  const location = useLocation();
+  const [language, setLanguage] = useState(localLanguage);
+
+  // page settings
+  const page = location.pathname;
+  const copy = page === "/about" ? aboutCopy[language] : homeCopy[language];
   const pageTitle =
-    page === "not-found"
+    page === "/not-found"
       ? `${notFoundCopy[language].title} | Ripples`
       : copy.pageTitle;
-  const pageDescription =
-    page === "not-found"
-      ? notFoundCopy[language].description
-      : copy.pageDescription;
-  const mainLabel =
-    page === "not-found" ? notFoundCopy[language].title : copy.mainLabel;
-  const heroTitle =
-    page === "home" ? undefined : page === "about" ? "About me?" : "404";
-
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
 
   useEffect(() => {
     document.documentElement.lang = language;
     document.title = pageTitle;
-    document
-      .querySelector('meta[name="description"]')
-      ?.setAttribute("content", pageDescription);
-  }, [language, pageTitle, pageDescription]);
+    localStorage.setItem("language", language);
+  }, [language, pageTitle]);
 
   return (
-    <div className={`site-page ${page}-page`} lang={language}>
-      <SiteHeader
-        page={page}
-        language={language}
-        onLanguageChange={setLanguage}
-        onNavigate={navigate}
-      />
-      <SiteHero language={language} title={heroTitle} phase={phase} />
+    <div className="site-page" lang={language}>
+      <SiteHeader language={language} onLanguageChange={setLanguage} />
+      <SiteHero language={language} />
       <div className="home-layout">
         <Profile language={language} />
-        <main
-          className={`home-main page-transition--${phase}`}
-          aria-label={mainLabel}
-          aria-busy={phase !== "idle"}
-          onAnimationEnd={finishTransition}
-        >
-          {page === "home" ? (
-            <HomePage language={language} />
-          ) : page === "about" ? (
-            <AboutPage language={language} />
-          ) : (
-            <NotFound language={language} onNavigate={navigate} />
-          )}
+        <main>
+          <Routes>
+            <Route path="/" element={<HomePage language={language} />} />
+            <Route path="/about" element={<AboutPage language={language} />} />
+            <Route path="*" element={<NotFound language={language} />} />
+          </Routes>
         </main>
       </div>
       <SiteFooter language={language} />
