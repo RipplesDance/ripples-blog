@@ -6,20 +6,20 @@ import PostMeta from "../components/home/PostMeta.jsx";
 import { getArticleBySlug } from "../content/articles/articles.js";
 import NotFound from "./NotFound.jsx";
 import "./ArticlePage.css";
+import { useTranslation } from "react-i18next";
 
-// 提到组件外部，避免每次渲染重建引用导致 DOM 重复挂载
 const REMARK_PLUGINS = [remarkGfm];
 
-export default function ArticlePage({ language }) {
+export default function ArticlePage() {
+  const { t, i18n } = useTranslation();
+  const currentLang = i18n.resolvedLanguage ?? "en";
   const { slug } = useParams();
-  const article = getArticleBySlug(slug, language);
+  const article = getArticleBySlug(slug, currentLang);
 
-  // 切换文章时滚动回顶部
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [slug]);
 
-  // 同步浏览器标签页标题
   useEffect(() => {
     if (article?.frontmatter?.title) {
       document.title = article.frontmatter.title;
@@ -27,28 +27,34 @@ export default function ArticlePage({ language }) {
   }, [article]);
 
   if (!article) {
-    return <NotFound language={language}></NotFound>;
+    return <NotFound></NotFound>;
   }
+  const declear = {
+    "AI generated": "",
+  };
 
   const { meta, frontmatter, content } = article;
-  // need i18n
   return (
     <article className="article-page">
       <Link to="/" className="article-back">
-        {`<- back to home`}
+        {t("notFound.backToHome")}
       </Link>
 
       <header className="article-header">
-        <PostMeta article={article} language={language} />
+        <PostMeta article={article} />
         <h1 className="article-title">{frontmatter.title}</h1>
-        {(meta.author || frontmatter.creationMode) && (
-          <div className="article-byline">
-            {meta.author && <span>by {meta.author}</span>}
-            {frontmatter.creationMode && (
-              <span className="article-badge">{frontmatter.creationMode}</span>
-            )}
-          </div>
-        )}
+
+        <div className="article-byline">
+          {meta.author && <span>{t("article.author")}</span>}
+          {frontmatter.creationMode && (
+            <span className="article-badge">
+              {t("article.creationMode", {
+                creationMode: t(`article.${frontmatter.creationMode}`),
+              })}
+            </span>
+          )}
+        </div>
+
         {meta.image && (
           <div className="article-cover-frame">
             <img

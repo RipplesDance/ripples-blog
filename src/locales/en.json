@@ -89,6 +89,13 @@
   "notFound": {
     "title": "Page not found",
     "description": "We could not find this page or article. Return home to browse the available content.",
-    "backToHome": "Back to home"
+    "backToHome": "←Back to home"
+  },
+  "article": {
+    "creationMode": "created {{creationMode}}",
+    "AI generated": "by AI",
+    "AI assisted": "with AI assisted",
+    "human": "without AI",
+    "author": "by ripples"
   }
 }

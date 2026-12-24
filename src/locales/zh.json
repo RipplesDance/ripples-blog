@@ -88,5 +88,12 @@
     "title": "未找到内容",
     "description": "没有找到这个页面或文章，可以返回首页查看已有内容。",
     "backToHome": "返回首页"
+  },
+  "article": {
+    "creationMode": "{{creationMode}}创作",
+    "AI generated": "AI",
+    "AI assisted": "AI辅助",
+    "human": "纯手工",
+    "author": "Ripples 创作"
   }
 }
