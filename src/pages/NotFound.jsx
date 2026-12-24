@@ -1,17 +1,17 @@
 import { notFoundCopy } from "../mocks/notFound.js";
 import { Link } from "react-router";
 import "./NotFound.css";
+import { useTranslation } from "react-i18next";
 
-export default function NotFound({ language = "en" }) {
-  const copy = notFoundCopy[language];
-  console.log(copy);
+export default function NotFound() {
+  const { t, i18n } = useTranslation();
   return (
     <section className="not-found">
       <p className="not-found-code">404 not found</p>
-      <h2>{copy.title}</h2>
-      <p className="not-found-description">{copy.description}</p>
+      <h2>{t("notFound.title")}</h2>
+      <p className="not-found-description">{t("notFound.description")}</p>
       <Link className="not-found-home" to="/">
-        {copy.backToHome}
+        {t("notFound.backToHome")}
       </Link>
     </section>
   );
