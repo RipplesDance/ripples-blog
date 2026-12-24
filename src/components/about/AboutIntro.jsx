@@ -1,27 +1,28 @@
 import React from "react";
 import { mockProfile, profileCopy } from "../../mocks/profile.js";
 import "./AboutIntro.css";
+import { useTranslation } from "react-i18next";
 
 export default function AboutIntro({ copy, language, image }) {
+  const { t, i18n } = useTranslation();
+  const currentLang = i18n.resolvedLanguage ?? "en";
   return (
     <section className="about-intro" aria-labelledby="about-title">
       <div className="about-intro-copy">
         <div className="about-identity">
-          <img
-            src={`/images/${mockProfile.avatar}`}
-            alt={profileCopy[language].avatarAlt}
-          />
-          <span>{copy.eyebrow}</span>
+          <img src={`/images/home/avatar-forest.jpg`} alt={"Ripples' avatar"} />
+          <span>{t("about.eyebrow")}</span>
         </div>
-        <h2 id="about-title">
-          {copy.greeting} <span>{mockProfile.name}.</span>
-        </h2>
-        <p className="about-role">{copy.role}</p>
-        <p className="about-introduction">{copy.introduction}</p>
-        <p>{copy.story}</p>
+        <h2 id="about-title">{t("about.greeting")}</h2>
+        <p className="about-role">{t("about.role")}</p>
+        <p className="about-introduction">{t("about.introduction")}</p>
+        <p>{t("about.story")}</p>
       </div>
       <figure className="about-illustration">
-        <img src={`/images/${image}`} alt={copy.illustrationAlt} />
+        <img
+          src={`/images/home/post-ui-hillside.jpg`}
+          alt={t("about.illustrationAlt")}
+        />
       </figure>
     </section>
   );

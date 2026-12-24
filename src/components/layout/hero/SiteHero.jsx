@@ -3,13 +3,15 @@ import { homeCopy, homeImages, homeHeroText } from "../../../mocks/home.js";
 import HeroTypewriter from "./HeroTypewriter.jsx";
 import { mockProfile } from "../../../mocks/profile.js";
 import "./SiteHero.css";
+import { useTranslation } from "react-i18next";
 
 // Repeating a 720-unit curve lets each layer loop without exposing an edge.
 const ripplePath =
   "M-720 60Q-540 10-360 60T0 60T360 60T720 60T1080 60T1440 60T1800 60T2160 60L2160 140H-720Z";
 
-export default function SiteHero({ language, title }) {
-  const copy = homeCopy[language];
+export default function SiteHero({ title }) {
+  const { t, i18n } = useTranslation();
+  const currentLang = i18n.resolvedLanguage ?? "en";
 
   return (
     <section className="hero">
@@ -17,7 +19,7 @@ export default function SiteHero({ language, title }) {
         <source srcSet={`/images/${homeImages.heroSmall}`} />
         <img
           src={`/images/${homeImages.hero}`}
-          alt={copy.heroAlt}
+          alt={t("home.heroAlt")}
           fetchPriority="high"
         />
       </picture>
@@ -31,17 +33,17 @@ export default function SiteHero({ language, title }) {
               <p className="hero-subtitle" lang="en">
                 <HeroTypewriter />
               </p>
-              <div className="hero-socials" aria-label={copy.heroSocials}>
+              <div className="hero-socials" aria-label={t("home.heroSocials")}>
                 {mockProfile.socials.map((item) => (
                   <a
                     className={`hero-social hero-social--${item.id}`}
                     key={item.id}
                     href={item.href}
                     target={item.id === "email" ? undefined : "_blank"}
-                    aria-label={item.label[language]}
-                    title={item.label[language]}
+                    aria-label={item.label[currentLang]}
+                    title={item.label[currentLang]}
                   >
-                    <img src={item.src} alt="" width="25" height="25" />
+                    <img src={item.src} width="25px" height="25px" />
                   </a>
                 ))}
               </div>

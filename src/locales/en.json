@@ -1,0 +1,94 @@
+{
+  "site": {
+    "home": "Home",
+    "about": "About",
+    "navigation": "Main navigation",
+    "language": "Display language",
+    "footer": "Learn, build, share."
+  },
+  "heroTitle": {
+    "about": "About me?"
+  },
+  "home": {
+    "pageTitle": "Ripples | Developer Notes",
+    "pageDescription": "Notes on frontend development, APIs and databases. Learning, building and sharing with Ripples.",
+    "heroAlt": "A moonlit lavender field beneath a deep blue sky",
+    "heroSocials": "Social platforms",
+    "mainLabel": "Homepage content",
+    "featured": "Featured notes",
+    "latest": "Recent writing"
+  },
+  "about": {
+    "pageTitle": "About | Ripples",
+    "mainLabel": "About Ripples",
+    "pageDescription": "Meet Ripples: a developer learning through practical projects, thoughtful interfaces and clear writing.",
+    "mockNotice": "Sample profile · Frontend preview",
+    "eyebrow": "A LITTLE INTRODUCTION",
+    "greeting": "Hi, I’m Ripples",
+    "role": "Developer, reader & curious human.",
+    "introduction": "I enjoy turning a small idea into something useful, then understanding how every piece fits together.",
+    "story": "This blog is my notebook along the way: a place for practical experiments, things I’m learning, and the occasional thought beyond the code.",
+    "illustrationAlt": "A hand-painted meadow beneath a wide blue sky",
+    "illustrationCredit": "Hand-painted landscape by heartpunch! · CC0",
+    "focusTitle": "What I’m exploring",
+    "focusIntro": "A few threads that run through my work and learning.",
+    "focuses": [
+      {
+        "id": "frontend",
+        "title": "Thoughtful interfaces",
+        "description": "Readable, responsive pages with clear component boundaries and useful details that make the interface easier to use.",
+        "tools": "React · JavaScript · CSS"
+      },
+      {
+        "id": "full-stack",
+        "title": "The whole request",
+        "description": "Following data from the screen through an API to a database, and understanding the decisions at each step.",
+        "tools": "API contracts · Relational data · Mock data"
+      },
+      {
+        "id": "practice",
+        "title": "Small, steady improvements",
+        "description": "Making changes that are easy to review, checking the result, and writing down what I would do differently next time.",
+        "tools": "Accessibility · Testing · Documentation"
+      }
+    ],
+    "notes": [
+      {
+        "id": "working-style",
+        "title": "How I like to work",
+        "paragraphs": [
+          "Start with a clear problem. Build a small version. Make the names and responsibilities easy to understand.",
+          "I value readable code, useful feedback and asking a good question when something is unclear."
+        ]
+      },
+      {
+        "id": "outside-code",
+        "title": "Beyond the editor",
+        "paragraphs": [
+          "Reading and keeping notes help me slow down and notice connections. I like a personal website that leaves a little space for that side of life, too."
+        ]
+      }
+    ],
+    "siteNoteTitle": "About this space",
+    "siteNote": "Ripples is a personal developer blog, built a piece at a time. I write in English and Chinese to practise explaining technical ideas clearly in both languages."
+  },
+  "profile": {
+    "name": "Ripples",
+    "profileLabel": "About Ripples",
+    "avatarAlt": "A watercolor forest, used as the Ripples avatar",
+    "profileRole": "Developer · blogger · reader",
+    "profileIntro": "Notes on web development, useful tools, reading and everyday life.",
+    "profileSocials": "Social platforms",
+    "profileCategories": "Top categories",
+    "otherCategories_one": "Other {{count}} category yet to display",
+    "otherCategories_other": "Other {{count}} categories yet to display",
+    "status-articles": "articles",
+    "status-chars": "chars",
+    "status-categories": "categories"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "We could not find this page or article. Return home to browse the available content.",
+    "backToHome": "Back to home"
+  }
+}
