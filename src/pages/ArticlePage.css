@@ -4,15 +4,22 @@
   padding: 24px 16px;
 }
 
+.article-title {
+  margin: 12px 0;
+}
+
+.article-cover-frame img {
+  border-radius: 8px;
+}
+
 .article-back {
   display: inline-block;
   margin-bottom: 16px;
+  text-decoration: none;
 }
 
-.article-byline {
-  display: flex;
-  gap: 24px;
-  margin-bottom: 16px;
+.article-back:hover {
+  color: var(--pink);
 }
 
 .article-cover,
@@ -35,12 +42,12 @@
 }
 
 .article-body h2 {
-  font-size: 36px;
+  font-size: 24px;
   margin: 12px 0;
 }
 
 .article-body h3 {
-  font-size: 24px;
+  font-size: 18px;
   margin: 6px 0;
 }
 

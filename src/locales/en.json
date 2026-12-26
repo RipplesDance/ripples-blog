@@ -93,9 +93,8 @@
   },
   "article": {
     "creationMode": "created {{creationMode}}",
-    "AI generated": "by AI",
-    "AI assisted": "with AI assisted",
-    "human": "without AI",
-    "author": "by ripples"
+    "AI generated": "created by AI",
+    "AI assisted": "created with AI assisted",
+    "human": "created without AI"
   }
 }
