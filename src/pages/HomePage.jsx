@@ -47,6 +47,8 @@ export default function HomePage({ language }) {
 
     return items;
   };
+  // tailwind class
+  const container = "flex ";
   const items = getPageItems(page, totalPage);
   const pagination = items.map((item, idx) => {
     if (idx === 0) {
