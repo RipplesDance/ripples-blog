@@ -1,133 +1,65 @@
-import React, { useState } from "react";
-import PostCard from "../components/home/PostCard.jsx";
-import { homeCopy, mockArticles } from "../mocks/home.js";
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import PostCard from "../components/home/PostCard.jsx";
+import Pagination from "../components/home/Pagination.jsx";
+import { getArticlesByLanguage } from "../content/articles/articles.js";
 import "./HomePage.css";
-import articleFolders, {
-  getArticlesByLanguage,
-  getArticleStatus,
-} from "../content/articles/articles.js";
 
-export default function HomePage({ language }) {
-  const { t, i18n } = useTranslation();
-  const currentLang = i18n.resolvedLanguage ?? "en";
-  const articles = getArticlesByLanguage(currentLang);
+const POSTS_PER_PAGE = 1;
 
-  //pagination
-  const contentPerPage = 5;
-  const [page, setPage] = useState(1);
-  const currentPageContent = articles.slice(
-    (page - 1) * contentPerPage,
-    page * contentPerPage,
+function PostSection({ id, title, articles, language, children }) {
+  return (
+    <section aria-labelledby={id}>
+      <h2 className="section-title" id={id}>
+        {title}
+      </h2>
+      <div className="post-list">
+        {articles.map((article, index) => (
+          <PostCard
+            key={article.meta.id}
+            article={article}
+            reverse={index % 2 === 1}
+            language={language}
+          />
+        ))}
+      </div>
+      {children}
+    </section>
   );
-  const totalPage = Math.ceil(articles.length / contentPerPage);
-  // calculate pagination and return [page(int or string)];
-  const getPageItems = function (current, total) {
-    if (total <= 6) {
-      const result = ["<"];
-      Array.from({ length: total }, (_, i) => result.push(i + 1));
-      result.push(">");
-      return result;
-    }
-    // use set for unique
-    const pages = new Set([1, total, current - 1, current, current + 1]);
-    const sorted = [...pages]
-      .filter((p) => p >= 1 && p <= total)
-      .sort((a, b) => a - b);
+}
 
-    const items = ["<"];
-    for (let i = 0; i < sorted.length; i++) {
-      if (i > 0 && sorted[i] - sorted[i - 1] >= 2) {
-        items.push("...");
-      }
-      items.push(sorted[i]);
-    }
-    items.push(">");
-    console.log(items);
+export default function HomePage() {
+  const { t, i18n } = useTranslation();
+  const language = i18n.resolvedLanguage ?? "en";
+  const articles = getArticlesByLanguage(language);
+  const featured = articles.filter((article) => article.meta.featured);
 
-    return items;
-  };
-  // tailwind class
-  const container = "flex ";
-  const items = getPageItems(page, totalPage);
-  const pagination = items.map((item, idx) => {
-    if (idx === 0) {
-      return (
-        <button
-          key={"prev"}
-          onClick={() =>
-            setPage((page) => {
-              return Math.max(1, page - 1);
-            })
-          }
-        >
-          {item}
-        </button>
-      );
-    } else if (idx === items.length - 1) {
-      return (
-        <button
-          key={"next"}
-          onClick={() =>
-            setPage((page) => {
-              return Math.min(totalPage, page + 1);
-            })
-          }
-        >
-          {item}
-        </button>
-      );
-    }
-    return item === "..." ? (
-      <span key={`ellipsis-${idx}`}>...</span>
-    ) : (
-      <button
-        className={page === item ? "button-active" : ""}
-        key={item}
-        onClick={() => setPage(item)}
-        aria-current={item === page ? "page" : undefined}
-      >
-        {item}
-      </button>
-    );
-  });
+  const [page, setPage] = useState(1);
+  const totalPage = Math.ceil(articles.length / POSTS_PER_PAGE);
+  // 切换语言后文章可能变少，防止页码越界
+  const currentPage = Math.min(page, Math.max(totalPage, 1));
+  const start = (currentPage - 1) * POSTS_PER_PAGE;
+
   return (
     <>
-      <section aria-labelledby="pinned-title">
-        <h2 className="section-title" id="pinned-title">
-          {t("home.featured")}
-        </h2>
-        <div className="post-list">
-          {articles
-            .filter((article) => article.meta.featured)
-            .map((article, index) => {
-              return (
-                <PostCard
-                  key={article.meta.id}
-                  article={article} // json object
-                  reverse={index % 2 === 1}
-                  language={currentLang}
-                ></PostCard>
-              );
-            })}
-        </div>
-      </section>
-      <section aria-labelledby="posts-title">
-        <h2 className="section-title" id="posts-title">
-          {t("home.latest")}
-        </h2>
-        <div className="post-list">
-          {currentPageContent.map((article, index) => (
-            <PostCard
-              key={article.meta.id}
-              article={article}
-              reverse={index % 2 === 1}
-              language={currentLang}
-            />
-          ))}
-        </div>
-        <div className="pagination">{pagination}</div>
-      </section>
+      <PostSection
+        id="pinned-title"
+        title={t("home.featured")}
+        articles={featured}
+        language={language}
+      />
+      <PostSection
+        id="posts-title"
+        title={t("home.latest")}
+        articles={articles.slice(start, start + POSTS_PER_PAGE)}
+        language={language}
+      >
+        <Pagination
+          page={currentPage}
+          totalPage={totalPage}
+          onChange={setPage}
+        />
+      </PostSection>
     </>
   );
 }
