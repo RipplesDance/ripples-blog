@@ -1,12 +1,9 @@
+@import "tailwindcss";
+
 :root {
   font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
   color: #57515a;
   background: #fdfbfc;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
 }
 
 body {

@@ -31,7 +31,6 @@ const syncHtmlLang = (lng) => {
   const active = lng || i18n.resolvedLanguage || "en";
   document.documentElement.lang = active.startsWith("zh") ? "zh" : "en";
 };
-console.log(i18n);
 syncHtmlLang(i18n.resolvedLanguage);
 i18n.on("languageChanged", syncHtmlLang);
 

@@ -29,9 +29,6 @@ export default function ArticlePage() {
   if (!article) {
     return <NotFound></NotFound>;
   }
-  const declear = {
-    "AI generated": "",
-  };
 
   const { meta, frontmatter, content } = article;
   return (
@@ -43,17 +40,6 @@ export default function ArticlePage() {
       <header className="article-header">
         <PostMeta article={article} />
         <h1 className="article-title">{frontmatter.title}</h1>
-
-        <div className="article-byline">
-          {meta.author && <span>{t("article.author")}</span>}
-          {frontmatter.creationMode && (
-            <span className="article-badge">
-              {t("article.creationMode", {
-                creationMode: t(`article.${frontmatter.creationMode}`),
-              })}
-            </span>
-          )}
-        </div>
 
         {meta.image && (
           <div className="article-cover-frame">

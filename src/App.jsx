@@ -18,7 +18,6 @@ export default function App() {
     "/": undefined,
     "/about": t("heroTitle.about"),
   };
-  console.log(location);
   const title = siteTitle[location.pathname];
 
   return (

@@ -1,52 +1,65 @@
-import React from "react";
-import PostCard from "../components/home/PostCard.jsx";
-import { homeCopy, mockArticles } from "../mocks/home.js";
+import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import PostCard from "../components/home/PostCard.jsx";
+import Pagination from "../components/home/Pagination.jsx";
+import { getArticlesByLanguage } from "../content/articles/articles.js";
 import "./HomePage.css";
-import articleFolders, {
-  getArticlesByLanguage,
-} from "../content/articles/articles.js";
 
-export default function HomePage({ language }) {
+const POSTS_PER_PAGE = 1;
+
+function PostSection({ id, title, articles, language, children }) {
+  return (
+    <section aria-labelledby={id}>
+      <h2 className="section-title" id={id}>
+        {title}
+      </h2>
+      <div className="post-list">
+        {articles.map((article, index) => (
+          <PostCard
+            key={article.meta.id}
+            article={article}
+            reverse={index % 2 === 1}
+            language={language}
+          />
+        ))}
+      </div>
+      {children}
+    </section>
+  );
+}
+
+export default function HomePage() {
   const { t, i18n } = useTranslation();
-  const currentLang = i18n.resolvedLanguage ?? "en";
-  const articles = getArticlesByLanguage(currentLang);
+  const language = i18n.resolvedLanguage ?? "en";
+  const articles = getArticlesByLanguage(language);
+  const featured = articles.filter((article) => article.meta.featured);
+
+  const [page, setPage] = useState(1);
+  const totalPage = Math.ceil(articles.length / POSTS_PER_PAGE);
+  // 切换语言后文章可能变少，防止页码越界
+  const currentPage = Math.min(page, Math.max(totalPage, 1));
+  const start = (currentPage - 1) * POSTS_PER_PAGE;
+
   return (
     <>
-      <section aria-labelledby="pinned-title">
-        <h2 className="section-title" id="pinned-title">
-          {t("home.featured")}
-        </h2>
-        <div className="post-list">
-          {articles
-            .filter((article) => article.meta.featured)
-            .map((article, index) => {
-              return (
-                <PostCard
-                  key={article.meta.id}
-                  article={article} // json object
-                  reverse={index % 2 === 1}
-                  language={currentLang}
-                ></PostCard>
-              );
-            })}
-        </div>
-      </section>
-      <section aria-labelledby="posts-title">
-        <h2 className="section-title" id="posts-title">
-          {t("home.latest")}
-        </h2>
-        <div className="post-list">
-          {articles.map((article, index) => (
-            <PostCard
-              key={article.meta.id}
-              article={article}
-              reverse={index % 2 === 1}
-              language={currentLang}
-            />
-          ))}
-        </div>
-      </section>
+      <PostSection
+        id="pinned-title"
+        title={t("home.featured")}
+        articles={featured}
+        language={language}
+      />
+      <PostSection
+        id="posts-title"
+        title={t("home.latest")}
+        articles={articles.slice(start, start + POSTS_PER_PAGE)}
+        language={language}
+      >
+        <Pagination
+          page={currentPage}
+          totalPage={totalPage}
+          onChange={setPage}
+        />
+      </PostSection>
     </>
   );
 }
