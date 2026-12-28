@@ -4,7 +4,7 @@ description: "There are many harnesses nowadays. Do you know what the pros and c
 category:
   - AI
   - Vibe coding
-creationMode: human
+creationMode: Human
 ---
 
 ## What is vibe coding

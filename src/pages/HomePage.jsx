@@ -5,7 +5,7 @@ import Pagination from "../components/home/Pagination.jsx";
 import { getArticlesByLanguage } from "../content/articles/articles.js";
 import "./HomePage.css";
 
-const POSTS_PER_PAGE = 1;
+const POSTS_PER_PAGE = 5;
 
 function PostSection({ id, title, articles, language, children }) {
   return (

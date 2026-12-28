@@ -16,7 +16,15 @@
     "heroSocials": "社交平台",
     "mainLabel": "主页内容",
     "featured": "精选笔记",
-    "latest": "最新记录"
+    "latest": "最新记录",
+    "series": "系列",
+    "archive": "归档",
+    "categories": "分类",
+    "articles": "文章",
+    "bug": "bug",
+    "improvement": "优化",
+    "tutorial": "教程",
+    "opinion": "观点"
   },
   "about": {
     "pageTitle": "关于 | Ripples",

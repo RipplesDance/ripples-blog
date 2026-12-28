@@ -16,7 +16,15 @@
     "heroSocials": "Social platforms",
     "mainLabel": "Homepage content",
     "featured": "Featured notes",
-    "latest": "Recent writing"
+    "latest": "Recent writing",
+    "series": "series",
+    "archive": "archive",
+    "categories": "categories",
+    "articles": "articles",
+    "bug": "bug",
+    "improvement": "improvement",
+    "tutorial": "tutorial",
+    "opinion": "opinion"
   },
   "about": {
     "pageTitle": "About | Ripples",
