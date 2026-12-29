@@ -1,7 +1,7 @@
 ---
 title: "How a message crosses the internet in a fraction of a second"
 description: "Packets, addresses and routers: the simple ideas that let billions of devices talk to each other."
-category:
+tag:
   - Networking
   - Fundamentals
 creationMode: AI generated

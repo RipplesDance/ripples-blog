@@ -1,11 +1,12 @@
 ---
 title: "My understanding about AI taste"
 description: "I developed AI novel for 6 months, and here is what I got from it"
-category:
+tag:
   - AI
   - Novel
 status: draft
 creationMode: AI generated
+draft: true;
 ---
 
 > Just my personal opinion. If you don't like it, please go easy on me. I typed all of this by hand, and I hope it helps a little for everyone who writes novels with AI. If I've misled anyone, my apologies!

@@ -5,7 +5,7 @@ import Pagination from "../components/home/Pagination.jsx";
 import { getArticlesByLanguage } from "../content/articles/articles.js";
 import "./HomePage.css";
 
-const POSTS_PER_PAGE = 1;
+const POSTS_PER_PAGE = 5;
 
 function PostSection({ id, title, articles, language, children }) {
   return (
@@ -32,11 +32,11 @@ export default function HomePage() {
   const { t, i18n } = useTranslation();
   const language = i18n.resolvedLanguage ?? "en";
   const articles = getArticlesByLanguage(language);
+  console.log(articles);
   const featured = articles.filter((article) => article.meta.featured);
 
   const [page, setPage] = useState(1);
   const totalPage = Math.ceil(articles.length / POSTS_PER_PAGE);
-  // 切换语言后文章可能变少，防止页码越界
   const currentPage = Math.min(page, Math.max(totalPage, 1));
   const start = (currentPage - 1) * POSTS_PER_PAGE;
 

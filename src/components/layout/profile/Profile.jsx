@@ -1,7 +1,7 @@
 import React from "react";
 import { profileCopy, mockProfile } from "../../../mocks/profile.js";
 import {
-  getTopCategories,
+  getTopTags,
   getArticleStatus,
 } from "../../../content/articles/articles.js";
 import "./Profile.css";
@@ -11,7 +11,7 @@ import { useTranslation } from "react-i18next";
 export default function Profile({ language }) {
   const { t, i18n } = useTranslation();
   const currentLang = i18n.resolvedLanguage ?? "en";
-  const categories = getTopCategories(currentLang, 5);
+  const tags = getTopTags(currentLang, 5);
   const articleStatus = getArticleStatus(currentLang);
   return (
     <aside className="profile" aria-label={t("profile.profileLabel")}>
@@ -45,8 +45,8 @@ export default function Profile({ language }) {
           <span>{articleStatus.articleNum}</span>
         </Link>
         <Link to={undefined}>
-          <span>{t("profile.status-categories")}</span>
-          <span>{articleStatus.categoryNum}</span>
+          <span>{t("profile.status-tags")}</span>
+          <span>{articleStatus.tagNum}</span>
         </Link>
         <Link to={undefined}>
           <span>{t("profile.status-chars")}</span>
@@ -55,23 +55,23 @@ export default function Profile({ language }) {
       </section>
 
       <section className="profile-section">
-        <h3>{t("profile.profileCategories")}</h3>
+        <h3 className="my-2">{t("profile.profileTag")}</h3>
 
         <ul className="profile-category-list">
-          {categories.map((category) => (
-            <li key={category[0]}>
+          {tags.map((tag) => (
+            <li key={tag[0]}>
               <img
                 src="/images/icons/lucide/folder.svg"
                 alt="folder"
                 aria-hidden="true"
               />
-              <span>{category[0]}</span>
-              <span className="profile-category-count">{category[1]}</span>
+              <span>{tag[0]}</span>
+              <span className="profile-category-count">{tag[1]}</span>
             </li>
           ))}
-          <li className="other-categories">
-            {t("profile.otherCategories", {
-              count: articleStatus.categoryNum - 5, // only displayed 5 categories
+          <li className="other-tags">
+            {t("profile.otherTags", {
+              count: articleStatus.tagNum - 5, // only displayed 5 tags
             })}
           </li>
         </ul>

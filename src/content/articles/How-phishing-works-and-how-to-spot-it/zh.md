@@ -1,7 +1,7 @@
 ---
 title: "钓鱼攻击是如何运作的，以及如何识别它"
 description: "大多数攻击并不是破门而入，而是说服你主动开门。了解这些套路与防御办法。"
-category:
+tag:
   - 安全
   - 安全意识
 creationMode: AI generated

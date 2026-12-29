@@ -1,7 +1,7 @@
 ---
 title: "浏览器里的小锁图标到底意味着什么"
 description: "HTTPS保护的是你和网站之间的通道，但它并不能说明这个网站是否诚实可信。"
-category:
+tag:
   - 安全
   - Web
 creationMode: AI generated

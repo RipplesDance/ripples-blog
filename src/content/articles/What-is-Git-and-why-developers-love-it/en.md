@@ -1,7 +1,7 @@
 ---
 title: "What is Git, and why do developers love it?"
 description: "Git is the tool that lets thousands of people work on the same project without destroying each other's work."
-category:
+tag:
   - Programming
   - Git
 creationMode: AI generated

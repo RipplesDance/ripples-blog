@@ -4,10 +4,16 @@
     "about": "About",
     "navigation": "Main navigation",
     "language": "Display language",
-    "footer": "Learn, build, share."
+    "footer": "Learn, build, share.",
+    "projects": "projects"
   },
   "heroTitle": {
-    "about": "About me?"
+    "about": "About me?",
+    "tags": "All tags"
+  },
+  "tags": {
+    "total": "in total",
+    "frequent": "the most frequent tag is: "
   },
   "home": {
     "pageTitle": "Ripples | Developer Notes",
@@ -16,7 +22,16 @@
     "heroSocials": "Social platforms",
     "mainLabel": "Homepage content",
     "featured": "Featured notes",
-    "latest": "Recent writing"
+    "latest": "Recent writing",
+    "series": "series",
+    "archive": "archive",
+    "tags": "tags",
+    "categories": "categories",
+    "articles": "articles",
+    "bug": "bug",
+    "improvement": "improvement",
+    "tutorial": "tutorial",
+    "opinion": "opinion"
   },
   "about": {
     "pageTitle": "About | Ripples",
@@ -82,9 +97,13 @@
     "profileCategories": "Top categories",
     "otherCategories_one": "Other {{count}} category yet to display",
     "otherCategories_other": "Other {{count}} categories yet to display",
+    "profileTag": "Top tag",
+    "otherTags_one": "Other {{count}} tag yet to display",
+    "otherTags_other": "Other {{count}} tags yet to display",
     "status-articles": "articles",
     "status-chars": "chars",
-    "status-categories": "categories"
+    "status-categories": "categories",
+    "status-tags": "tags"
   },
   "notFound": {
     "title": "Page not found",

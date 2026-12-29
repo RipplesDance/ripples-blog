@@ -1,7 +1,7 @@
 ---
 title: "What is cloud computing?"
 description: "The cloud is not a mysterious place in the sky. It is computing power that you rent over the internet."
-category:
+tag:
   - Cloud
   - Fundamentals
 creationMode: AI generated

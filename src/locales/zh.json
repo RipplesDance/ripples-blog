@@ -4,10 +4,16 @@
     "about": "关于",
     "navigation": "主导航",
     "language": "显示语言",
-    "footer": "学习、构建与分享。"
+    "footer": "学习、构建与分享。",
+    "projects": "项目"
   },
   "heroTitle": {
-    "about": "关于我？"
+    "about": "关于我？",
+    "tags": "所有标签"
+  },
+  "tags": {
+    "total": "个标签",
+    "frequent": "最常用的标签是："
   },
   "home": {
     "pageTitle": "Ripples | 开发者笔记",
@@ -16,7 +22,16 @@
     "heroSocials": "社交平台",
     "mainLabel": "主页内容",
     "featured": "精选笔记",
-    "latest": "最新记录"
+    "latest": "最新记录",
+    "series": "系列",
+    "archive": "归档",
+    "categories": "分类",
+    "tags": "标签",
+    "articles": "文章",
+    "bug": "bug",
+    "improvement": "优化",
+    "tutorial": "教程",
+    "opinion": "观点"
   },
   "about": {
     "pageTitle": "关于 | Ripples",
@@ -79,10 +94,13 @@
     "profileIntro": "记录 Web 开发、实用工具、阅读与日常生活。",
     "profileSocials": "社交平台",
     "profileCategories": "分类",
+    "profileTag": "热门标签",
     "otherCategories": "还有其他 {{count}} 个分类未显示",
+    "otherTags": "还有其他 {{count}} 个标签未显示",
     "status-articles": "文章",
     "status-chars": "字符",
-    "status-categories": "类型"
+    "status-categories": "类型",
+    "status-tags": "标签"
   },
   "notFound": {
     "title": "未找到内容",
