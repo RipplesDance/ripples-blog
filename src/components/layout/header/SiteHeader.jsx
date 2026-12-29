@@ -28,6 +28,7 @@ export default function SiteHeader() {
         <Link to="/">{t("site.home")}</Link>
         <Link to="/about">{t("site.about")}</Link>
         <Dropdown links={links} headLink={headLink}></Dropdown>
+        <Link to="/projects">{t("site.projects")}</Link>
       </nav>
       <div className="language-switch" aria-label={currentLang}>
         <button
