@@ -1,7 +1,7 @@
 ---
 title: "内存和存储：为什么电脑两者都需要"
 description: "它们都用GB来衡量，但做的事情完全不同。这里用通俗的话讲讲两者的区别。"
-category:
+tag:
   - 硬件
   - 基础知识
 creationMode: AI generated

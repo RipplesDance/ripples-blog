@@ -1,7 +1,7 @@
 ---
 title: "一条消息如何在一瞬间穿越互联网"
 description: "数据包、地址和路由器：让数十亿台设备能够相互通信的几个简单思想。"
-category:
+tag:
   - 网络
   - 基础知识
 creationMode: AI generated

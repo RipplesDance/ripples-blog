@@ -1,7 +1,7 @@
 ---
 title: "My understanding about AI taste"
 description: "I developed AI novel for 6 months, and here is what I got from it"
-category:
+tag:
   - AI
   - Novel
 status: draft

@@ -1,7 +1,7 @@
 ---
 title: "用SSH密钥代替密码登录"
 description: "SSH密钥比密码更安全也更方便。这里介绍如何创建密钥、安装密钥，并加固你的服务器。"
-category:
+tag:
   - Linux
   - 安全
 creationMode: AI generated

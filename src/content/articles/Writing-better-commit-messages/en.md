@@ -1,7 +1,7 @@
 ---
 title: "Writing better commit messages"
 description: "A good commit message is a gift to your future self. Here is a simple format that makes your Git history useful."
-category:
+tag:
   - Git
   - Best practices
 creationMode: AI generated

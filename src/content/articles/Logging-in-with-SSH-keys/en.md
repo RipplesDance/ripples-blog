@@ -1,7 +1,7 @@
 ---
 title: "Logging in with SSH keys instead of passwords"
 description: "SSH keys are safer and more convenient than passwords. Here is how to create one, install it and lock down your server."
-category:
+tag:
   - Linux
   - Security
 creationMode: AI generated

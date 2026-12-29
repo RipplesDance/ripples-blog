@@ -1,7 +1,7 @@
 ---
 title: "Learn the basics before you rely on AI"
 description: "AI coding tools are impressive, but without the fundamentals you can't tell good output from bad. An argument for learning the basics first."
-category:
+tag:
   - AI
   - Career
 creationMode: AI generated

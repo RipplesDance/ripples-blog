@@ -1,7 +1,7 @@
 ---
 title: "Why boring technology is often the right choice"
 description: "New tools are exciting. Proven tools are productive. A case for choosing the boring option most of the time."
-category:
+tag:
   - Engineering
   - Architecture
 creationMode: AI generated

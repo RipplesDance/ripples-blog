@@ -1,7 +1,7 @@
 ---
 title: "Python虚拟环境入门"
 description: "为什么每个Python项目都应该有自己的环境，以及使用它所需要的几条命令。"
-category:
+tag:
   - Python
   - 编程
 creationMode: AI generated

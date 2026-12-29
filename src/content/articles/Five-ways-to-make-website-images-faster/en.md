@@ -1,7 +1,7 @@
 ---
 title: "Five ways to make your website's images faster"
 description: "Images are usually the heaviest part of a web page. These five changes can make yours load much faster."
-category:
+tag:
   - Web
   - Performance
 creationMode: AI generated

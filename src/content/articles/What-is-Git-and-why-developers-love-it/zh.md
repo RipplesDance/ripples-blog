@@ -1,7 +1,7 @@
 ---
 title: "Git是什么？为什么开发者都爱它？"
 description: "Git让成千上万的人可以在同一个项目上协作，而不会毁掉彼此的工作。"
-category:
+tag:
   - 编程
   - Git
 creationMode: AI generated

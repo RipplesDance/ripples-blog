@@ -1,7 +1,7 @@
 ---
 title: "什么是云计算？"
 description: "云并不是天上某个神秘的地方，而是你通过互联网租用的计算能力。"
-category:
+tag:
   - 云计算
   - 基础知识
 creationMode: AI generated

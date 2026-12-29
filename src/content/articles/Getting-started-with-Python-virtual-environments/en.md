@@ -1,7 +1,7 @@
 ---
 title: "Getting started with Python virtual environments"
 description: "Why every Python project should have its own environment, and the few commands you need to use one."
-category:
+tag:
   - Python
   - Programming
 creationMode: AI generated

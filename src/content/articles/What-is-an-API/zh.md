@@ -1,7 +1,7 @@
 ---
 title: "API是什么？软件世界的“服务员”"
 description: "API让程序之间可以互相对话。这里介绍它们是什么、长什么样，以及为什么你每天都在使用它们。"
-category:
+tag:
   - 编程
   - 基础知识
 creationMode: AI generated

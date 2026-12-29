@@ -3,7 +3,7 @@ import "./PostMeta.css";
 import { useTranslation } from "react-i18next";
 
 export default function PostMeta({ article }) {
-  const category = `${article.frontmatter.category.map((category) => category).join(", ")}`;
+  const tags = `${article.frontmatter.tag.map((category) => category).join(", ")}`;
   const { t, i18n } = useTranslation();
   const creationMode = {
     "ai generated": "bot.svg",
@@ -12,22 +12,22 @@ export default function PostMeta({ article }) {
   };
   const series = {
     bug: "bug.svg",
-    improvment: "improvment.svg",
+    improvement: "improvement.svg",
     tutorial: "tutorial.svg",
     opinion: "opinion.svg",
   };
   return (
     <div className="post-meta">
       <span className="post-meta-item" title="category">
-        <img src="/images/icons/lucide/folder.svg" alt={category} />
-        <span>{category}</span>
+        <img src="/images/icons/lucide/folder.svg" alt={tags} />
+        <span>{tags}</span>
       </span>
       <span className="post-meta-item" title="series">
         <img
-          src={`/images/icons/lucide/${series[article.meta.series.toLowerCase()]}`}
-          alt={series[article.meta.series.toLowerCase()]}
+          src={`/images/icons/lucide/${series[article.meta.category.toLowerCase()]}`}
+          alt={series[article.meta.category.toLowerCase()]}
         />
-        <span>{t(`home.${article.meta.series.toLowerCase()}`)}</span>
+        <span>{t(`home.${article.meta.category.toLowerCase()}`)}</span>
       </span>
       <span className="post-meta-item" title="created in">
         <img

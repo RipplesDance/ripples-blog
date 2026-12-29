@@ -1,7 +1,7 @@
 ---
 title: "让网站图片加载更快的五个办法"
 description: "图片通常是网页里最“重”的部分。做好这五项改动，可以让你的网页加载快很多。"
-category:
+tag:
   - Web
   - 性能
 creationMode: AI generated

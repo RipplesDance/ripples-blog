@@ -1,7 +1,7 @@
 ---
 title: "网站应该如何保存你的密码"
 description: "一个好的网站永远不知道你的密码。下面介绍哈希、加盐和慢速算法是如何做到这一点的。"
-category:
+tag:
   - 安全
   - 基础知识
 creationMode: AI generated

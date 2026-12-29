@@ -1,7 +1,7 @@
 ---
 title: "为什么“无聊”的技术往往是正确的选择"
 description: "新工具令人兴奋，成熟的工具更有生产力。这是一篇主张大多数时候选择“无聊”方案的观点文章。"
-category:
+tag:
   - 工程实践
   - 架构
 creationMode: AI generated

@@ -14,9 +14,9 @@ export default function SiteHeader() {
     to: "",
   };
   const links = [
-    { to: "/categories", label: t("home.categories") },
+    { to: "/tags", label: t("home.tags") },
     { to: "/archive", label: t("home.archive") },
-    { to: "/series", label: t("home.series") },
+    { to: "/categories", label: t("home.categories") },
   ];
 
   return (

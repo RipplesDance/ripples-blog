@@ -1,7 +1,7 @@
 ---
 title: "为什么你的日期总是差一天"
 description: "日期提前了一天，几乎总是时区问题。这里讲讲它为什么会发生，以及如何避免。"
-category:
+tag:
   - JavaScript
   - 调试
 creationMode: AI generated

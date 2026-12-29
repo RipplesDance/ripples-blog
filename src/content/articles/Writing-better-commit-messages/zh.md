@@ -1,7 +1,7 @@
 ---
 title: "写出更好的提交信息"
 description: "好的提交信息是送给未来的自己的礼物。这里介绍一种简单的格式，让你的Git历史真正有用。"
-category:
+tag:
   - Git
   - 最佳实践
 creationMode: AI generated

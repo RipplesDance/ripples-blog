@@ -1,7 +1,7 @@
 ---
 title: "Regular expressions for beginners: a practical introduction"
 description: "Regular expressions look like line noise at first. Learn the dozen symbols that cover most everyday use."
-category:
+tag:
   - Programming
   - JavaScript
 creationMode: AI generated

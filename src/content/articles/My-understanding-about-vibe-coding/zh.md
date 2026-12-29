@@ -1,7 +1,7 @@
 ---
 title: "我对氛围编程的理解"
 description: "现在有很多AI编程工具（harness），你知道它们的优缺点分别是什么吗？"
-category:
+tag:
   - AI
   - 氛围编程
 creationMode: AI generated

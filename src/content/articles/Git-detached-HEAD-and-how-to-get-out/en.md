@@ -1,7 +1,7 @@
 ---
 title: "Git 'detached HEAD': what it means and how to get out"
 description: "Seeing 'You are in detached HEAD state' can feel scary. It is normal, and getting out of it takes one command."
-category:
+tag:
   - Git
   - Debugging
 creationMode: AI generated

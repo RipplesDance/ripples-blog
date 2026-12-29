@@ -1,7 +1,7 @@
 ---
 title: "Git的“detached HEAD”是什么意思，怎么摆脱它"
 description: "看到“You are in detached HEAD state”可能会让人心慌。其实这很正常，摆脱它只需要一条命令。"
-category:
+tag:
   - Git
   - 调试
 creationMode: AI generated

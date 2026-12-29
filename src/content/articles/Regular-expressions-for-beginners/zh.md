@@ -1,7 +1,7 @@
 ---
 title: "正则表达式入门：实用指南"
 description: "正则表达式乍一看像一堆乱码。学会这十几个符号，就能应对日常的大部分用途。"
-category:
+tag:
   - 编程
   - JavaScript
 creationMode: AI generated

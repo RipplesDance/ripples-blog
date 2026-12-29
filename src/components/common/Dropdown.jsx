@@ -1,8 +1,6 @@
 import { Link } from "react-router";
 
 export default function Dropdown({ links, headLink }) {
-  console.log(links);
-  console.log(headLink);
   const container =
     "invisible absolute left-1/2 top-full z-30 -translate-x-1/2 translate-y-1 pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-has-[:focus-visible]:visible group-has-[:focus-visible]:translate-y-0 group-has-[:focus-visible]:opacity-100";
   return (

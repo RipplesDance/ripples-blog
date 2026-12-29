@@ -1,7 +1,7 @@
 ---
 title: "读懂并解决CORS错误"
 description: "“Blocked by CORS policy”是浏览器里最让人困惑的错误之一。这里讲讲它的含义，以及如何正确地解决它。"
-category:
+tag:
   - Web
   - 调试
 creationMode: AI generated

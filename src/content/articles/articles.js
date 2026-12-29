@@ -55,7 +55,7 @@ export function parseFrontmatter(raw) {
 export function getArticlesByLanguage(language) {
   const articles = [];
   for (const [key, value] of Object.entries(articleFolders)) {
-    const raw = modules[`./${key}/${language}.md`];
+    const raw = modules[`./${key}/${language.toLowerCase()}.md`];
     if (!raw) {
       continue;
     }
@@ -79,38 +79,41 @@ export function getArticleBySlug(slug, language) {
   );
 }
 
-export function getTopCategories(language, top) {
+export function getTopTags(language, top = -1) {
   const articles = getArticlesByLanguage(language);
-  const categories = {};
+  const Tags = {};
   articles.forEach((article) => {
-    article.frontmatter.category.forEach((category) => {
-      categories[category] = (categories[category] ?? 0) + 1;
+    article.frontmatter.tag.forEach((tag) => {
+      Tags[tag] = (Tags[tag] ?? 0) + 1;
     });
   });
-  // calculate top N categories
-  const topN = Object.entries(categories)
-    .sort(([, a], [, b]) => b - a)
-    .slice(0, top);
+  // calculate top N tags
+  const topN =
+    top <= 0
+      ? Object.entries(Tags).sort(([, a], [, b]) => b - a)
+      : Object.entries(Tags)
+          .sort(([, a], [, b]) => b - a)
+          .slice(0, top);
   return topN;
 }
 
 export function getArticleStatus(language) {
   const articles = getArticlesByLanguage(language);
   const articleNum = articles.length;
-  // number of categories and number of words
+  // number of tags and number of words
   let charNum = 0;
   const set = new Set();
   articles.forEach((article) => {
     charNum += article.content.length;
-    article.frontmatter.category.forEach((category) => {
-      set.add(category);
+    article.frontmatter.tag.forEach((tag) => {
+      set.add(tag);
     });
   });
-  const categoryNum = set.size;
+  const tagNum = set.size;
 
   return {
     articleNum,
-    categoryNum,
+    tagNum,
     charNum,
   };
 }

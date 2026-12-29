@@ -1,7 +1,7 @@
 ---
 title: "Why your dates are off by one day"
 description: "A date that appears one day early is almost always a time zone problem. Here is why it happens and how to avoid it."
-category:
+tag:
   - JavaScript
   - Debugging
 creationMode: AI generated

@@ -1,7 +1,7 @@
 ---
 title: "用通俗的话讲讲大语言模型是怎么工作的"
 description: "ChatGPT、Claude这样的聊天机器人都建立在大语言模型之上。它们是什么？为什么有时会胡编乱造？"
-category:
+tag:
   - AI
   - 基础知识
 creationMode: AI generated

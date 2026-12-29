@@ -1,7 +1,7 @@
 ---
 title: "依赖AI之前，先学好基础"
 description: "AI编程工具令人印象深刻，但没有扎实的基础，你就无法分辨输出的好坏。这是一篇主张先学基础的观点文章。"
-category:
+tag:
   - AI
   - 职业发展
 creationMode: AI generated

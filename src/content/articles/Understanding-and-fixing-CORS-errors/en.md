@@ -1,7 +1,7 @@
 ---
 title: "Understanding and fixing CORS errors"
 description: "'Blocked by CORS policy' is one of the most confusing errors in the browser. Here is what it means and how to fix it properly."
-category:
+tag:
   - Web
   - Debugging
 creationMode: AI generated
