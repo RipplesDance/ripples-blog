@@ -1,6 +1,6 @@
 import * as yaml from "js-yaml";
 
-const getArticleFolders = function () {
+export function getArticleFolders() {
   const files = import.meta.glob("./*/*.yaml", {
     query: "?raw",
     eager: true,
@@ -15,10 +15,7 @@ const getArticleFolders = function () {
     }
   }
   return articleFolders;
-};
-
-const articleFolders = getArticleFolders();
-export default articleFolders;
+}
 
 const modules = import.meta.glob("./**/*.md", {
   query: "?raw",
@@ -54,6 +51,7 @@ export function parseFrontmatter(raw) {
 
 export function getArticlesByLanguage(language) {
   const articles = [];
+  const articleFolders = getArticleFolders();
   for (const [key, value] of Object.entries(articleFolders)) {
     const raw = modules[`./${key}/${language.toLowerCase()}.md`];
     if (!raw) {
