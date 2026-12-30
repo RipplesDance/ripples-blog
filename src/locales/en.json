@@ -5,11 +5,14 @@
     "navigation": "Main navigation",
     "language": "Display language",
     "footer": "Learn, build, share.",
-    "projects": "projects"
+    "bookmarks": "Bookmarks",
+    "projects": "Projects"
   },
   "heroTitle": {
     "about": "About me?",
-    "tags": "All tags"
+    "bookmarks": "Bookmarks",
+    "tags": "All tags",
+    "projects": "Projects"
   },
   "tags": {
     "total": "in total",
