@@ -15,6 +15,18 @@
     "total": "个标签",
     "frequent": "最常用的标签是："
   },
+  "projects": {
+    "head": "我做过的项目",
+    "status": {
+      "developing": "开发中",
+      "planning": "计划中",
+      "maintaining": "维护中",
+      "archived": "已归档",
+      "all": "全部"
+    },
+    "checkOnGithub": "在Github上查看",
+    "details": "查看详情"
+  },
   "home": {
     "pageTitle": "Ripples | 开发者笔记",
     "pageDescription": "记录前端开发、后端接口与数据库的学习实践，与 Ripples 一起学习、构建和分享。",

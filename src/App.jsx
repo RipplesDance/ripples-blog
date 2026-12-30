@@ -11,6 +11,7 @@ import "./App.css";
 import { useLocation, Routes, Route } from "react-router";
 import { useTranslation } from "react-i18next";
 import TagsPage from "./pages/TagsPage.jsx";
+import ProjectsPage from "./pages/ProjectsPage.jsx";
 
 export default function App() {
   const { t, i18n } = useTranslation();
@@ -34,6 +35,7 @@ export default function App() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/posts/:slug" element={<ArticlePage />} />
             <Route path="/tags" element={<TagsPage />} />
+            <Route path="/projects" element={<ProjectsPage />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>

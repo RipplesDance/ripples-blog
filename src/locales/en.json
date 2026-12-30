@@ -15,6 +15,18 @@
     "total": "in total",
     "frequent": "the most frequent tag is: "
   },
+  "projects": {
+    "head": "Projects I did",
+    "status": {
+      "developing": "Developing",
+      "planning": "Planning",
+      "maintaining": "Maintaining",
+      "all": "All",
+      "archived": "Archived"
+    },
+    "checkOnGithub": "check on Github",
+    "details": "details"
+  },
   "home": {
     "pageTitle": "Ripples | Developer Notes",
     "pageDescription": "Notes on frontend development, APIs and databases. Learning, building and sharing with Ripples.",
