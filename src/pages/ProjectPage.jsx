@@ -8,6 +8,14 @@ export default function ProjectsPage() {
   const { t, i18n } = useTranslation();
   const [current, setCurrent] = useState("all");
 
+  const status = [
+    { value: "all", key: "projects.status.all" },
+    { value: "developing", key: "projects.status.developing" },
+    { value: "planning", key: "projects.status.planning" },
+    { value: "maintaining", key: "projects.status.maintaining" },
+    { value: "archived", key: "projects.status.archived" },
+  ];
+
   const filterClick = function (status) {
     if (status === "all") return projects;
     const filteredProject = projects.filter(
@@ -18,7 +26,7 @@ export default function ProjectsPage() {
   return (
     <section>
       <h2 className="text-3xl">{t("projects.head")}</h2>
-      <Filter current={current} onFilter={setCurrent}></Filter>
+      <Filter current={current} onFilter={setCurrent} pairs={status}></Filter>
       <div className="grid grid-cols-2 gap-4">
         <Projects projects={filterClick(current)}></Projects>
       </div>

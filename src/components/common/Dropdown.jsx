@@ -1,4 +1,5 @@
 import { Link } from "react-router";
+import { ChevronDown } from "lucide-react";
 
 export default function Dropdown({ links, headLink }) {
   const container =
@@ -15,10 +16,10 @@ export default function Dropdown({ links, headLink }) {
       ) : (
         <button className="flex items-center rounded-full bg-transparent border-0 cursor-pointer">
           {headLink.label}
+          <ChevronDown className="size-4 transition-transform duration-200 group-hover:rotate-180"></ChevronDown>
         </button>
       )}
 
-      {/* 用 pt-2 而不是 mt-2，鼠标移向菜单时不会中断悬浮 */}
       <div className={container}>
         <ul className="w-40 rounded-2xl bg-(--light-pink) p-2 shadow-lg backdrop-blur">
           {links.map(({ to, label }) => (

@@ -11,7 +11,8 @@ import "./App.css";
 import { useLocation, Routes, Route } from "react-router";
 import { useTranslation } from "react-i18next";
 import TagsPage from "./pages/TagsPage.jsx";
-import ProjectsPage from "./pages/ProjectsPage.jsx";
+import ProjectPage from "./pages/ProjectPage.jsx";
+import BookmarkPage from "./pages/BookmarkPage.jsx";
 
 export default function App() {
   const { t, i18n } = useTranslation();
@@ -20,6 +21,8 @@ export default function App() {
     "/": undefined,
     "/about": t("heroTitle.about"),
     "/tags": t("heroTitle.tags"),
+    "/projects": t("heroTitle.projects"),
+    "/bookmarks": t("heroTitle.bookmarks"),
   };
   const title = siteTitle[location.pathname];
 
@@ -35,7 +38,8 @@ export default function App() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/posts/:slug" element={<ArticlePage />} />
             <Route path="/tags" element={<TagsPage />} />
-            <Route path="/projects" element={<ProjectsPage />} />
+            <Route path="/projects" element={<ProjectPage />} />
+            <Route path="/bookmarks" element={<BookmarkPage />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
