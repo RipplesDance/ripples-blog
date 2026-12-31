@@ -26,11 +26,6 @@ src/
     layout/               Shared site header and footer.
     home/                 Home components
     about/                About components
-  mocks/
-    site.js               共享导航与页脚文案
-    profile.js            共享个人资料、头像与双语简介
-    home.js               首页文案、模拟文章与分类
-    about.js              About 双语内容与配图
   styles/
     tokens.css            Css varaiables
     global.css            Global settings
@@ -59,14 +54,25 @@ location / {
 }
 ```
 
-Keep backend/API locations separate from this frontend fallback.
+## Future plan
 
-## Articles
+- [x] Tailwind CSS
+- [x] Docker
+- [] Node.js
+- [] Database
+- [] Customised domain
+- [] Deploy online
 
-Homepage cards use only `mockArticles` from `src/mocks/home.js`. They display
-sample titles, summaries, images, categories and dates, without article links.
-`src/components/home/PostMeta.jsx` displays each card's category and date.
+## Developing plan
 
-Existing Markdown files remain in `src/content/articles/` for later development.
-They are not loaded or rendered. Article loading, detail pages and body statistics
-have been removed. Unknown paths display `src/components/common/NotFound.jsx`.
+- [x] project page
+- [x] bookmarks page
+- [x] playlist page
+- [] archive page
+- [] category page
+
+## Recurring plan
+
+- [ ] `monthly` publish articles
+- [ ] `monthly` update projects
+- [ ] `monthly` update playlist

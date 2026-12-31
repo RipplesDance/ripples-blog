@@ -13,6 +13,7 @@ import { useTranslation } from "react-i18next";
 import TagsPage from "./pages/TagsPage.jsx";
 import ProjectPage from "./pages/ProjectPage.jsx";
 import BookmarkPage from "./pages/BookmarkPage.jsx";
+import PlaylistPage from "./pages/PlaylistPage.jsx";
 
 export default function App() {
   const { t, i18n } = useTranslation();
@@ -23,6 +24,7 @@ export default function App() {
     "/tags": t("heroTitle.tags"),
     "/projects": t("heroTitle.projects"),
     "/bookmarks": t("heroTitle.bookmarks"),
+    "/playlist": t("heroTitle.playlist"),
   };
   const title = siteTitle[location.pathname];
 
@@ -40,6 +42,7 @@ export default function App() {
             <Route path="/tags" element={<TagsPage />} />
             <Route path="/projects" element={<ProjectPage />} />
             <Route path="/bookmarks" element={<BookmarkPage />} />
+            <Route path="/playlist" element={<PlaylistPage />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </main>
