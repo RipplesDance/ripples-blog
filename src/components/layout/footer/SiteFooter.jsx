@@ -1,5 +1,4 @@
 import React from "react";
-import { siteCopy } from "../../../mocks/site.js";
 import { useTranslation } from "react-i18next";
 import "./SiteFooter.css";
 

@@ -2,7 +2,6 @@ import React from "react";
 import AboutIntro from "../components/about/AboutIntro.jsx";
 import AboutFocus from "../components/about/AboutFocus.jsx";
 import AboutNotes from "../components/about/AboutNotes.jsx";
-import { aboutCopy, aboutImages } from "../mocks/about.js";
 import "./AboutPage.css";
 import { useTranslation } from "react-i18next";
 

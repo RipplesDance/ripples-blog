@@ -32,7 +32,7 @@ export default function HomePage() {
   const { t, i18n } = useTranslation();
   const language = i18n.resolvedLanguage ?? "en";
   const articles = getArticlesByLanguage(language);
-  console.log(articles);
+
   const featured = articles.filter((article) => article.meta.featured);
 
   const [page, setPage] = useState(1);
