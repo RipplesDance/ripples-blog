@@ -58,18 +58,18 @@ location / {
 
 - [x] Tailwind CSS
 - [x] Docker
-- [] Node.js
-- [] Database
-- [] Customised domain
-- [] Deploy online
+- [ ] Node.js
+- [ ] Database
+- [ ] Customised domain
+- [ ] Deploy online
 
 ## Developing plan
 
 - [x] project page
 - [x] bookmarks page
 - [x] playlist page
-- [] archive page
-- [] category page
+- [ ] archive page
+- [ ] category page
 
 ## Recurring plan
 
