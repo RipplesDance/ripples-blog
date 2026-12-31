@@ -6,13 +6,15 @@
     "language": "显示语言",
     "footer": "学习、构建与分享。",
     "bookmarks": "书签",
-    "projects": "项目"
+    "projects": "项目",
+    "playlist": "歌单"
   },
   "heroTitle": {
     "about": "关于我？",
     "tags": "所有标签",
     "bookmarks": "书签",
-    "projects": "项目"
+    "projects": "项目",
+    "playlist": "歌单"
   },
   "tags": {
     "total": "个标签",

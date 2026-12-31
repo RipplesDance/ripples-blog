@@ -6,13 +6,15 @@
     "language": "Display language",
     "footer": "Learn, build, share.",
     "bookmarks": "Bookmarks",
-    "projects": "Projects"
+    "projects": "Projects",
+    "playlist": "playlist"
   },
   "heroTitle": {
     "about": "About me?",
     "bookmarks": "Bookmarks",
     "tags": "All tags",
-    "projects": "Projects"
+    "projects": "Projects",
+    "playlist": "Playlist"
   },
   "tags": {
     "total": "in total",
