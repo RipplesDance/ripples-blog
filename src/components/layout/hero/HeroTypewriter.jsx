@@ -1,9 +1,10 @@
 import React, { useEffect, useState } from "react";
 import "./HeroTypewriter.css";
 
+const WORDS = ["learning", "building", "connecting"];
+
 export default function HeroTypewriter() {
   const [text, setText] = useState("");
-  const words = ["learning", "building", "connecting"];
 
   useEffect(() => {
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -13,7 +14,7 @@ export default function HeroTypewriter() {
     let deleting = false;
 
     function tick() {
-      const word = words[wordIndex];
+      const word = WORDS[wordIndex];
       characterIndex += deleting ? -1 : 1;
       setText(word.slice(0, characterIndex));
 
@@ -23,7 +24,7 @@ export default function HeroTypewriter() {
         delay = 1300;
       } else if (deleting && characterIndex === 0) {
         deleting = false;
-        wordIndex = (wordIndex + 1) % words.length;
+        wordIndex = (wordIndex + 1) % WORDS.length;
         delay = 350;
       }
       timer = window.setTimeout(tick, delay);
@@ -34,7 +35,7 @@ export default function HeroTypewriter() {
       wordIndex = 0;
       characterIndex = 0;
       deleting = false;
-      setText(motion.matches ? words.join(" · ") : "");
+      setText(motion.matches ? WORDS.join(" · ") : "");
       if (!motion.matches) timer = window.setTimeout(tick, 350);
     }
 
@@ -44,11 +45,11 @@ export default function HeroTypewriter() {
       window.clearTimeout(timer);
       motion.removeEventListener("change", start);
     };
-  }, [words]);
+  }, []);
 
   return (
     <span className="hero-typewriter">
-      <span className="hero-typewriter-label">{words.join(", ")}</span>
+      <span className="hero-typewriter-label sr-only">{WORDS.join(", ")}</span>
       <span className="hero-typewriter-text" aria-hidden="true">
         {text}
         <span className="hero-typewriter-cursor" />
