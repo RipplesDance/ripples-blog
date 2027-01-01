@@ -1,5 +1,4 @@
 import React from "react";
-import { siteCopy } from "../../../mocks/site.js";
 import { Link } from "react-router";
 import { useTranslation } from "react-i18next";
 import "./SiteHeader.css";

@@ -1,10 +1,9 @@
 import React, { useEffect, useState } from "react";
-import { homeHeroText } from "../../../mocks/home.js";
 import "./HeroTypewriter.css";
 
 export default function HeroTypewriter() {
   const [text, setText] = useState("");
-  const words = homeHeroText.words;
+  const words = ["learning", "building", "connecting"];
 
   useEffect(() => {
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");

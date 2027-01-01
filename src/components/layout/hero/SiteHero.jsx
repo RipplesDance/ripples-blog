@@ -1,5 +1,5 @@
 import React from "react";
-import { homeCopy, homeImages, homeHeroText } from "../../../mocks/home.js";
+import { homeImages } from "../../../mocks/home.js";
 import HeroTypewriter from "./HeroTypewriter.jsx";
 import { mockProfile } from "../../../mocks/profile.js";
 import "./SiteHero.css";
@@ -26,7 +26,7 @@ export default function SiteHero({ title }) {
       <div className="hero-title">
         <div className="hero-content">
           <h1 id="site-title" lang="en">
-            {title || homeHeroText.title}
+            {title || "blog by ripples"}
           </h1>
           {!title && (
             <>

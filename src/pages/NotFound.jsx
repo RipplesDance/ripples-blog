@@ -1,4 +1,3 @@
-import { notFoundCopy } from "../mocks/notFound.js";
 import { Link } from "react-router";
 import "./NotFound.css";
 import { useTranslation } from "react-i18next";

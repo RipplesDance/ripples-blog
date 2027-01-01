@@ -47,10 +47,4 @@ export const mockProfile = {
       href: "https://x.com/Ripples395626",
     },
   ],
-  categories: [
-    { id: "tech", label: { en: "Tech", "zh-CN": "技术" }, count: 9 },
-    { id: "life", label: { en: "Life", "zh-CN": "生活" }, count: 5 },
-    { id: "reading", label: { en: "Reading", "zh-CN": "阅读" }, count: 4 },
-    { id: "notes", label: { en: "Notes", "zh-CN": "笔记" }, count: 3 },
-  ],
 };
